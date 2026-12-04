@@ -1,24 +1,11 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "cash": 10000.0,
   "books": {
     "5pct": {
       "risk_pct": 0.05,
       "closed": [
-        {
-          "sleeve": "S&P 500",
-          "ticker": "ES=F",
-          "micro": "MES",
-          "side": "long",
-          "contracts": 1,
-          "entry_time": "2020-01-02",
-          "entry": 3259.0,
-          "exit_time": "2020-01-08",
-          "exit": 3188.0848,
-          "pnl": -356.58,
-          "reason": "stop"
-        },
         {
           "sleeve": "Crude oil",
           "ticker": "CL=F",
@@ -28,8 +15,8 @@
           "entry_time": "2020-01-03",
           "entry": 63.05,
           "exit_time": "2020-01-08",
-          "exit": 60.6672,
-          "pnl": -240.28,
+          "exit": 60.5665,
+          "pnl": -250.35,
           "reason": "stop"
         },
         {
@@ -38,11 +25,11 @@
           "micro": "MGC",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2020-01-02",
-          "entry": 1524.5,
+          "entry_time": "2020-01-03",
+          "entry": 1549.2,
           "exit_time": "2020-01-09",
-          "exit": 1547.075,
-          "pnl": 223.75,
+          "exit": 1547.8044,
+          "pnl": -15.96,
           "reason": "stop"
         },
         {
@@ -51,11 +38,11 @@
           "micro": "MES",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2020-01-16",
-          "entry": 3316.5,
+          "entry_time": "2020-01-13",
+          "entry": 3289.75,
           "exit_time": "2020-01-27",
-          "exit": 3259.767,
-          "pnl": -285.67,
+          "exit": 3260.1023,
+          "pnl": -150.24,
           "reason": "stop"
         },
         {
@@ -64,11 +51,11 @@
           "micro": "M6E",
           "side": "short",
           "contracts": 3,
-          "entry_time": "2020-02-06",
-          "entry": 1.0983,
+          "entry_time": "2020-02-07",
+          "entry": 1.0951,
           "exit_time": "2020-02-26",
           "exit": 1.0918,
-          "pnl": 237.85,
+          "pnl": 119.61,
           "reason": "stop"
         },
         {
@@ -80,9 +67,22 @@
           "entry_time": "2020-02-18",
           "entry": 1600.0,
           "exit_time": "2020-02-28",
-          "exit": 1629.1053,
-          "pnl": 289.05,
+          "exit": 1629.1153,
+          "pnl": 289.15,
           "reason": "stop"
+        },
+        {
+          "sleeve": "Euro FX",
+          "ticker": "6E=F",
+          "micro": "M6E",
+          "side": "long",
+          "contracts": 1,
+          "entry_time": "2020-06-10",
+          "entry": 1.1394,
+          "exit_time": "2020-06-19",
+          "exit": 1.1191,
+          "pnl": -255.75,
+          "reason": "exit_break"
         },
         {
           "sleeve": "Crude oil",
@@ -128,12 +128,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2020-11-25",
           "entry": 1.1921,
           "exit_time": "2021-01-11",
           "exit": 1.2164,
-          "pnl": 602.25,
+          "pnl": 301.13,
           "reason": "exit_break"
         },
         {
@@ -141,12 +141,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2021-02-25",
           "entry": 1.2189,
           "exit_time": "2021-03-04",
           "exit": 1.1987,
-          "pnl": -508.7,
+          "pnl": -254.35,
           "reason": "stop"
         },
         {
@@ -194,11 +194,11 @@
           "micro": "MES",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2021-06-10",
-          "entry": 4238.0,
+          "entry_time": "2021-06-14",
+          "entry": 4254.75,
           "exit_time": "2021-06-21",
           "exit": 4168.4395,
-          "pnl": -349.8,
+          "pnl": -433.55,
           "reason": "stop"
         },
         {
@@ -258,12 +258,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "short",
-          "contracts": 3,
+          "contracts": 2,
           "entry_time": "2021-09-22",
           "entry": 1.1699,
           "exit_time": "2021-10-19",
           "exit": 1.1642,
-          "pnl": 207.86,
+          "pnl": 138.57,
           "reason": "stop"
         },
         {
@@ -314,7 +314,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8407,
+          "exit": 42807.8408,
           "pnl": -330.59,
           "reason": "stop"
         },
@@ -492,26 +492,13 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2023-06-15",
           "entry": 1.0951,
           "exit_time": "2023-07-24",
           "exit": 1.1091,
-          "pnl": 345.43,
+          "pnl": 172.71,
           "reason": "stop"
-        },
-        {
-          "sleeve": "S&P 500",
-          "ticker": "ES=F",
-          "micro": "MES",
-          "side": "long",
-          "contracts": 1,
-          "entry_time": "2023-07-19",
-          "entry": 4597.0,
-          "exit_time": "2023-08-02",
-          "exit": 4537.25,
-          "pnl": -300.75,
-          "reason": "exit_break"
         },
         {
           "sleeve": "Crude oil",
@@ -566,19 +553,6 @@
           "reason": "stop"
         },
         {
-          "sleeve": "Gold",
-          "ticker": "GC=F",
-          "micro": "MGC",
-          "side": "long",
-          "contracts": 1,
-          "entry_time": "2023-11-29",
-          "entry": 2047.1,
-          "exit_time": "2023-12-04",
-          "exit": 2041.0075,
-          "pnl": -62.92,
-          "reason": "stop"
-        },
-        {
           "sleeve": "Bitcoin",
           "ticker": "BTC-USD",
           "micro": "MBT",
@@ -628,19 +602,6 @@
           "exit_time": "2024-01-12",
           "exit": 42024.6087,
           "pnl": -295.34,
-          "reason": "stop"
-        },
-        {
-          "sleeve": "S&P 500",
-          "ticker": "ES=F",
-          "micro": "MES",
-          "side": "long",
-          "contracts": 1,
-          "entry_time": "2024-02-09",
-          "entry": 5044.0,
-          "exit_time": "2024-02-13",
-          "exit": 4937.0408,
-          "pnl": -536.8,
           "reason": "stop"
         },
         {
@@ -745,6 +706,19 @@
           "exit_time": "2024-09-10",
           "exit": 1.1034,
           "pnl": 51.47,
+          "reason": "stop"
+        },
+        {
+          "sleeve": "Bitcoin",
+          "ticker": "BTC-USD",
+          "micro": "MBT",
+          "side": "long",
+          "contracts": 1,
+          "entry_time": "2024-09-26",
+          "entry": 65181.0195,
+          "exit_time": "2024-10-01",
+          "exit": 61338.4149,
+          "pnl": -386.26,
           "reason": "stop"
         },
         {
@@ -964,27 +938,14 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.0994,
-          "unrealized": 2677.5
+          "stop": 1.0964,
+          "unrealized": 2761.88
         }
       ]
     },
     "8pct": {
       "risk_pct": 0.08,
       "closed": [
-        {
-          "sleeve": "S&P 500",
-          "ticker": "ES=F",
-          "micro": "MES",
-          "side": "long",
-          "contracts": 2,
-          "entry_time": "2020-01-02",
-          "entry": 3259.0,
-          "exit_time": "2020-01-08",
-          "exit": 3188.0848,
-          "pnl": -713.15,
-          "reason": "stop"
-        },
         {
           "sleeve": "Crude oil",
           "ticker": "CL=F",
@@ -994,8 +955,8 @@
           "entry_time": "2020-01-03",
           "entry": 63.05,
           "exit_time": "2020-01-08",
-          "exit": 60.6672,
-          "pnl": -480.56,
+          "exit": 60.5665,
+          "pnl": -500.7,
           "reason": "stop"
         },
         {
@@ -1004,11 +965,11 @@
           "micro": "MGC",
           "side": "long",
           "contracts": 2,
-          "entry_time": "2020-01-02",
-          "entry": 1524.5,
+          "entry_time": "2020-01-03",
+          "entry": 1549.2,
           "exit_time": "2020-01-09",
-          "exit": 1547.075,
-          "pnl": 447.5,
+          "exit": 1547.8044,
+          "pnl": -31.91,
           "reason": "stop"
         },
         {
@@ -1020,9 +981,22 @@
           "entry_time": "2020-01-09",
           "entry": 3276.0,
           "exit_time": "2020-01-27",
-          "exit": 3259.767,
-          "pnl": -83.17,
+          "exit": 3260.1023,
+          "pnl": -81.49,
           "reason": "stop"
+        },
+        {
+          "sleeve": "Crude oil",
+          "ticker": "CL=F",
+          "micro": "MCL",
+          "side": "short",
+          "contracts": 1,
+          "entry_time": "2020-01-31",
+          "entry": 51.56,
+          "exit_time": "2020-02-19",
+          "exit": 53.29,
+          "pnl": -175.0,
+          "reason": "exit_break"
         },
         {
           "sleeve": "S&P 500",
@@ -1033,8 +1007,8 @@
           "entry_time": "2020-02-06",
           "entry": 3345.25,
           "exit_time": "2020-02-24",
-          "exit": 3288.4194,
-          "pnl": -286.15,
+          "exit": 3288.4449,
+          "pnl": -286.03,
           "reason": "stop"
         },
         {
@@ -1042,12 +1016,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "short",
-          "contracts": 4,
-          "entry_time": "2020-02-06",
-          "entry": 1.0983,
+          "contracts": 5,
+          "entry_time": "2020-02-07",
+          "entry": 1.0951,
           "exit_time": "2020-02-26",
           "exit": 1.0918,
-          "pnl": 317.14,
+          "pnl": 199.35,
           "reason": "stop"
         },
         {
@@ -1059,8 +1033,8 @@
           "entry_time": "2020-02-18",
           "entry": 1600.0,
           "exit_time": "2020-02-28",
-          "exit": 1629.1053,
-          "pnl": 289.05,
+          "exit": 1629.1153,
+          "pnl": 289.15,
           "reason": "stop"
         },
         {
@@ -1103,6 +1077,19 @@
           "reason": "stop"
         },
         {
+          "sleeve": "Euro FX",
+          "ticker": "6E=F",
+          "micro": "M6E",
+          "side": "long",
+          "contracts": 2,
+          "entry_time": "2020-06-10",
+          "entry": 1.1394,
+          "exit_time": "2020-06-19",
+          "exit": 1.1191,
+          "pnl": -511.5,
+          "reason": "exit_break"
+        },
+        {
           "sleeve": "Gold",
           "ticker": "GC=F",
           "micro": "MGC",
@@ -1121,11 +1108,11 @@
           "micro": "MES",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2020-07-21",
-          "entry": 3251.25,
+          "entry_time": "2020-08-04",
+          "entry": 3300.0,
           "exit_time": "2020-09-03",
           "exit": 3466.6007,
-          "pnl": 1074.75,
+          "pnl": 831.0,
           "reason": "stop"
         },
         {
@@ -1185,12 +1172,12 @@
           "ticker": "CL=F",
           "micro": "MCL",
           "side": "short",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2020-10-29",
           "entry": 36.17,
           "exit_time": "2020-11-05",
           "exit": 39.1024,
-          "pnl": -590.49,
+          "pnl": -295.24,
           "reason": "stop"
         },
         {
@@ -1225,11 +1212,11 @@
           "micro": "MGC",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2020-12-17",
-          "entry": 1890.4,
+          "entry_time": "2021-01-04",
+          "entry": 1946.6,
           "exit_time": "2021-01-08",
           "exit": 1876.3634,
-          "pnl": -142.37,
+          "pnl": -704.37,
           "reason": "stop"
         },
         {
@@ -1264,11 +1251,11 @@
           "micro": "MES",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2021-02-08",
-          "entry": 3908.0,
+          "entry_time": "2021-02-12",
+          "entry": 3931.0,
           "exit_time": "2021-02-23",
           "exit": 3816.0058,
-          "pnl": -461.97,
+          "pnl": -576.97,
           "reason": "stop"
         },
         {
@@ -1315,12 +1302,12 @@
           "ticker": "CL=F",
           "micro": "MCL",
           "side": "long",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2021-04-29",
           "entry": 65.01,
           "exit_time": "2021-05-21",
           "exit": 61.6992,
-          "pnl": -666.15,
+          "pnl": -333.08,
           "reason": "stop"
         },
         {
@@ -1328,12 +1315,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 5,
+          "contracts": 4,
           "entry_time": "2021-04-19",
           "entry": 1.2018,
           "exit_time": "2021-06-03",
           "exit": 1.2127,
-          "pnl": 677.49,
+          "pnl": 542.0,
           "reason": "exit_break"
         },
         {
@@ -1354,12 +1341,12 @@
           "ticker": "ES=F",
           "micro": "MES",
           "side": "long",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2021-06-10",
           "entry": 4238.0,
           "exit_time": "2021-06-21",
           "exit": 4168.4395,
-          "pnl": -699.6,
+          "pnl": -349.8,
           "reason": "stop"
         },
         {
@@ -1485,11 +1472,11 @@
           "micro": "MES",
           "side": "long",
           "contracts": 1,
-          "entry_time": "2021-10-18",
-          "entry": 4477.5,
+          "entry_time": "2021-10-19",
+          "entry": 4511.25,
           "exit_time": "2021-11-26",
           "exit": 4618.4989,
-          "pnl": 702.99,
+          "pnl": 534.24,
           "reason": "stop"
         },
         {
@@ -1527,8 +1514,8 @@
           "entry_time": "2022-01-05",
           "entry": 43569.0039,
           "exit_time": "2022-02-01",
-          "exit": 38394.2163,
-          "pnl": 515.48,
+          "exit": 38397.6017,
+          "pnl": 515.14,
           "reason": "stop"
         },
         {
@@ -1536,12 +1523,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "short",
-          "contracts": 5,
+          "contracts": 4,
           "entry_time": "2022-01-26",
           "entry": 1.1258,
           "exit_time": "2022-02-02",
           "exit": 1.1325,
-          "pnl": -428.09,
+          "pnl": -342.47,
           "reason": "stop"
         },
         {
@@ -1605,7 +1592,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8407,
+          "exit": 42807.8408,
           "pnl": -661.19,
           "reason": "stop"
         },
@@ -1796,12 +1783,12 @@
           "ticker": "BTC-USD",
           "micro": "MBT",
           "side": "short",
-          "contracts": 5,
+          "contracts": 4,
           "entry_time": "2022-11-08",
           "entry": 18541.2715,
           "exit_time": "2022-11-30",
           "exit": 16941.1,
-          "pnl": 790.09,
+          "pnl": 632.07,
           "reason": "stop"
         },
         {
@@ -1823,11 +1810,11 @@
           "micro": "MES",
           "side": "short",
           "contracts": 1,
-          "entry_time": "2022-12-15",
-          "entry": 3897.0,
+          "entry_time": "2022-12-16",
+          "entry": 3871.47,
           "exit_time": "2023-01-11",
           "exit": 3990.0,
-          "pnl": -467.0,
+          "pnl": -594.65,
           "reason": "exit_break"
         },
         {
@@ -1848,12 +1835,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 4,
+          "contracts": 3,
           "entry_time": "2023-01-12",
           "entry": 1.085,
           "exit_time": "2023-02-03",
           "exit": 1.081,
-          "pnl": -210.5,
+          "pnl": -157.88,
           "reason": "exit_break"
         },
         {
@@ -1861,12 +1848,12 @@
           "ticker": "BTC-USD",
           "micro": "MBT",
           "side": "short",
-          "contracts": 7,
+          "contracts": 6,
           "entry_time": "2023-02-10",
           "entry": 21651.1836,
           "exit_time": "2023-02-15",
           "exit": 23107.0721,
-          "pnl": -1033.12,
+          "pnl": -885.53,
           "reason": "stop"
         },
         {
@@ -2017,12 +2004,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "short",
-          "contracts": 6,
+          "contracts": 5,
           "entry_time": "2023-10-03",
           "entry": 1.0481,
           "exit_time": "2023-10-23",
           "exit": 1.0641,
-          "pnl": -1212.61,
+          "pnl": -1010.51,
           "reason": "stop"
         },
         {
@@ -2095,12 +2082,12 @@
           "ticker": "CL=F",
           "micro": "MCL",
           "side": "short",
-          "contracts": 2,
+          "contracts": 1,
           "entry_time": "2023-12-06",
           "entry": 69.38,
           "exit_time": "2023-12-20",
           "exit": 75.2546,
-          "pnl": -1178.92,
+          "pnl": -589.46,
           "reason": "stop"
         },
         {
@@ -3126,8 +3113,8 @@
           "side": "short",
           "contracts": 12,
           "entry": 1.1535,
-          "stop": 1.0994,
-          "unrealized": 10709.99
+          "stop": 1.0964,
+          "unrealized": 11047.5
         },
         {
           "sleeve": "Bitcoin",
@@ -3136,8 +3123,8 @@
           "side": "short",
           "contracts": 2,
           "entry": 61901.8203,
-          "stop": 61196.2639,
-          "unrealized": 1612.84
+          "stop": 60423.6142,
+          "unrealized": 2158.43
         }
       ]
     }
