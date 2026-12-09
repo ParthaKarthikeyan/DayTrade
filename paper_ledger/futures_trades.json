@@ -1,6 +1,6 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "cash": 10000.0,
   "books": {
     "5pct": {
@@ -938,8 +938,8 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.0963,
-          "unrealized": 2476.87
+          "stop": 1.0954,
+          "unrealized": 2525.62
         }
       ]
     },
@@ -1488,8 +1488,8 @@
           "entry_time": "2022-01-05",
           "entry": 43569.0039,
           "exit_time": "2022-02-01",
-          "exit": 38392.0202,
-          "pnl": 515.7,
+          "exit": 38393.204,
+          "pnl": 515.58,
           "reason": "stop"
         },
         {
@@ -3087,8 +3087,8 @@
           "side": "short",
           "contracts": 12,
           "entry": 1.1535,
-          "stop": 1.0963,
-          "unrealized": 9907.49
+          "stop": 1.0954,
+          "unrealized": 10102.49
         },
         {
           "sleeve": "Bitcoin",
@@ -3097,8 +3097,8 @@
           "side": "short",
           "contracts": 2,
           "entry": 61901.8203,
-          "stop": 52560.485,
-          "unrealized": 2876.04
+          "stop": 52479.1397,
+          "unrealized": 2890.19
         }
       ]
     }
