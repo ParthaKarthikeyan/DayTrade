@@ -1741,8 +1741,23 @@
         "max_dd": 38.53,
         "open_positions": 2
       }
+    },
+    {
+      "date": "2026-12-10",
+      "5pct": {
+        "equity": 13952.93,
+        "ret_pct": 39.53,
+        "max_dd": 23.95,
+        "open_positions": 1
+      },
+      "8pct": {
+        "equity": 86026.69,
+        "ret_pct": 760.27,
+        "max_dd": 38.74,
+        "open_positions": 2
+      }
     }
   ],
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "rules_version": 2
 }
