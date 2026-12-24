@@ -1,6 +1,6 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "cash": 10000.0,
   "books": {
     "5pct": {
@@ -353,7 +353,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8408,
+          "exit": 42807.8406,
           "pnl": -330.59,
           "reason": "stop"
         },
@@ -1055,8 +1055,8 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.087,
-          "unrealized": 3015.0
+          "stop": 1.0858,
+          "unrealized": 3031.88
         }
       ]
     },
@@ -1618,8 +1618,8 @@
           "entry_time": "2022-01-21",
           "entry": 36457.3164,
           "exit_time": "2022-02-01",
-          "exit": 38401.563,
-          "pnl": -392.85,
+          "exit": 38382.2876,
+          "pnl": -388.99,
           "reason": "stop"
         },
         {
@@ -1696,7 +1696,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8408,
+          "exit": 42807.8406,
           "pnl": -991.78,
           "reason": "stop"
         },
@@ -3311,6 +3311,19 @@
           "exit": 3784.1225,
           "pnl": 686.77,
           "reason": "stop"
+        },
+        {
+          "sleeve": "Bitcoin",
+          "ticker": "BTC-USD",
+          "micro": "MBT",
+          "side": "short",
+          "contracts": 5,
+          "entry_time": "2026-11-19",
+          "entry": 61901.8203,
+          "exit_time": "2026-12-22",
+          "exit": 48267.2183,
+          "pnl": 6807.3,
+          "reason": "stop"
         }
       ],
       "open": [
@@ -3321,18 +3334,18 @@
           "side": "short",
           "contracts": 27,
           "entry": 1.1535,
-          "stop": 1.087,
-          "unrealized": 27135.0
+          "stop": 1.0858,
+          "unrealized": 27286.88
         },
         {
-          "sleeve": "Bitcoin",
-          "ticker": "BTC-USD",
-          "micro": "MBT",
-          "side": "short",
-          "contracts": 5,
-          "entry": 61901.8203,
-          "stop": 48267.2183,
-          "unrealized": 7540.92
+          "sleeve": "S&P 500",
+          "ticker": "ES=F",
+          "micro": "MES",
+          "side": "long",
+          "contracts": 2,
+          "entry": 7444.5,
+          "stop": 7021.0707,
+          "unrealized": 0.0
         }
       ]
     }
