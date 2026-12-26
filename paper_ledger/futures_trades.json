@@ -1,6 +1,6 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "cash": 10000.0,
   "books": {
     "5pct": {
@@ -314,7 +314,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8405,
+          "exit": 42807.8406,
           "pnl": -330.59,
           "reason": "stop"
         },
@@ -990,8 +990,8 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.0862,
-          "unrealized": 2962.5
+          "stop": 1.0854,
+          "unrealized": 3060.0
         }
       ]
     },
@@ -1553,8 +1553,8 @@
           "entry_time": "2022-01-21",
           "entry": 36457.3164,
           "exit_time": "2022-02-01",
-          "exit": 38378.2211,
-          "pnl": -388.18,
+          "exit": 38386.4847,
+          "pnl": -389.83,
           "reason": "stop"
         },
         {
@@ -1631,7 +1631,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8405,
+          "exit": 42807.8406,
           "pnl": -991.78,
           "reason": "stop"
         },
@@ -3269,8 +3269,8 @@
           "side": "short",
           "contracts": 22,
           "entry": 1.1535,
-          "stop": 1.0862,
-          "unrealized": 21725.0
+          "stop": 1.0854,
+          "unrealized": 22439.99
         },
         {
           "sleeve": "S&P 500",
@@ -3279,7 +3279,7 @@
           "side": "long",
           "contracts": 1,
           "entry": 7441.5,
-          "stop": 7101.708,
+          "stop": 7101.858,
           "unrealized": 263.75
         }
       ]
