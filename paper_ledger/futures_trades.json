@@ -1,6 +1,6 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "cash": 10000.0,
   "books": {
     "5pct": {
@@ -16,7 +16,7 @@
           "entry": 1.1005,
           "exit_time": "2020-02-26",
           "exit": 1.0918,
-          "pnl": 319.47,
+          "pnl": 319.08,
           "reason": "stop"
         },
         {
@@ -28,8 +28,8 @@
           "entry_time": "2020-02-18",
           "entry": 1600.0,
           "exit_time": "2020-02-28",
-          "exit": 1629.1411,
-          "pnl": 289.41,
+          "exit": 1629.1649,
+          "pnl": 289.65,
           "reason": "stop"
         },
         {
@@ -314,7 +314,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8406,
+          "exit": 42807.8407,
           "pnl": -330.59,
           "reason": "stop"
         },
@@ -990,8 +990,8 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.0854,
-          "unrealized": 3060.0
+          "stop": 1.0838,
+          "unrealized": 3129.37
         }
       ]
     },
@@ -1004,11 +1004,11 @@
           "micro": "MCL",
           "side": "short",
           "contracts": 1,
-          "entry_time": "2020-01-27",
-          "entry": 53.14,
+          "entry_time": "2020-01-31",
+          "entry": 51.56,
           "exit_time": "2020-02-19",
           "exit": 53.29,
-          "pnl": -17.0,
+          "pnl": -175.0,
           "reason": "exit_break"
         },
         {
@@ -1020,8 +1020,8 @@
           "entry_time": "2020-02-06",
           "entry": 3345.25,
           "exit_time": "2020-02-24",
-          "exit": 3288.4973,
-          "pnl": -285.76,
+          "exit": 3288.3139,
+          "pnl": -286.68,
           "reason": "stop"
         },
         {
@@ -1034,7 +1034,7 @@
           "entry": 1.1005,
           "exit_time": "2020-02-26",
           "exit": 1.0918,
-          "pnl": 532.46,
+          "pnl": 531.8,
           "reason": "stop"
         },
         {
@@ -1046,8 +1046,8 @@
           "entry_time": "2020-02-18",
           "entry": 1600.0,
           "exit_time": "2020-02-28",
-          "exit": 1629.1411,
-          "pnl": 289.41,
+          "exit": 1629.1649,
+          "pnl": 289.65,
           "reason": "stop"
         },
         {
@@ -1059,8 +1059,8 @@
           "entry_time": "2020-02-26",
           "entry": 48.73,
           "exit_time": "2020-04-03",
-          "exit": 28.8842,
-          "pnl": 1982.58,
+          "exit": 28.8843,
+          "pnl": 1982.57,
           "reason": "stop"
         },
         {
@@ -1172,12 +1172,12 @@
           "ticker": "6E=F",
           "micro": "M6E",
           "side": "long",
-          "contracts": 6,
+          "contracts": 5,
           "entry_time": "2020-10-20",
           "entry": 1.1833,
           "exit_time": "2020-10-29",
           "exit": 1.1707,
-          "pnl": -957.03,
+          "pnl": -797.53,
           "reason": "stop"
         },
         {
@@ -1553,8 +1553,8 @@
           "entry_time": "2022-01-21",
           "entry": 36457.3164,
           "exit_time": "2022-02-01",
-          "exit": 38386.4847,
-          "pnl": -389.83,
+          "exit": 38389.1458,
+          "pnl": -390.37,
           "reason": "stop"
         },
         {
@@ -1631,7 +1631,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8406,
+          "exit": 42807.8407,
           "pnl": -991.78,
           "reason": "stop"
         },
@@ -3269,8 +3269,8 @@
           "side": "short",
           "contracts": 22,
           "entry": 1.1535,
-          "stop": 1.0854,
-          "unrealized": 22439.99
+          "stop": 1.0838,
+          "unrealized": 22948.74
         },
         {
           "sleeve": "S&P 500",
@@ -3279,8 +3279,8 @@
           "side": "long",
           "contracts": 1,
           "entry": 7441.5,
-          "stop": 7101.858,
-          "unrealized": 263.75
+          "stop": 7144.0102,
+          "unrealized": 197.5
         }
       ]
     }
