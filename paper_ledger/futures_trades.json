@@ -1,6 +1,6 @@
 {
   "deployment_date": "2026-07-03",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "cash": 10000.0,
   "books": {
     "5pct": {
@@ -314,7 +314,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8407,
+          "exit": 42807.8406,
           "pnl": -330.59,
           "reason": "stop"
         },
@@ -990,8 +990,8 @@
           "side": "short",
           "contracts": 3,
           "entry": 1.1535,
-          "stop": 1.0838,
-          "unrealized": 3129.37
+          "stop": 1.0815,
+          "unrealized": 3275.63
         }
       ]
     },
@@ -1553,8 +1553,8 @@
           "entry_time": "2022-01-21",
           "entry": 36457.3164,
           "exit_time": "2022-02-01",
-          "exit": 38389.1458,
-          "pnl": -390.37,
+          "exit": 38386.8657,
+          "pnl": -389.91,
           "reason": "stop"
         },
         {
@@ -1631,7 +1631,7 @@
           "entry_time": "2022-04-11",
           "entry": 39521.9023,
           "exit_time": "2022-04-21",
-          "exit": 42807.8407,
+          "exit": 42807.8406,
           "pnl": -991.78,
           "reason": "stop"
         },
@@ -3269,8 +3269,8 @@
           "side": "short",
           "contracts": 22,
           "entry": 1.1535,
-          "stop": 1.0838,
-          "unrealized": 22948.74
+          "stop": 1.0815,
+          "unrealized": 24021.25
         },
         {
           "sleeve": "S&P 500",
@@ -3279,8 +3279,18 @@
           "side": "long",
           "contracts": 1,
           "entry": 7441.5,
-          "stop": 7144.0102,
-          "unrealized": 197.5
+          "stop": 7167.6289,
+          "unrealized": 107.5
+        },
+        {
+          "sleeve": "Gold",
+          "ticker": "GC=F",
+          "micro": "MGC",
+          "side": "short",
+          "contracts": 1,
+          "entry": 3563.3,
+          "stop": 3808.8523,
+          "unrealized": -0.0
         }
       ]
     }
